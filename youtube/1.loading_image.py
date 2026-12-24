@@ -1,3 +1,5 @@
+# loading the image into OpenCV
+
 import cv2
 
 image = cv2.imread("image.png")
