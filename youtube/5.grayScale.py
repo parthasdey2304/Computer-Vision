@@ -10,8 +10,11 @@ if image is not None:
     gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
 
     # showing the grayscale image on the screen
-    cv2.imshow("GrayScale Image.", gray)
-    cv2.waitKey(0)
-    cv2.destroyAllWindows()
+    if gray:
+        cv2.imshow("GrayScale Image.", gray)
+        cv2.waitKey(0)
+        cv2.destroyAllWindows()
+    else:
+        print("Error: Could not convert the image to grayscale.")
 else:
     print("Error: Could not load the image.")
